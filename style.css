@@ -1,0 +1,139 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+/* Style the container */
+.container{
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e3dbf6, #60abf1);
+  padding: 10px;
+}
+/* Style the card */
+.card{
+  width: 350px;
+  height: 515px;
+  margin: 100px auto 0;
+  perspective: 1000px;
+}
+.card-inner{
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: transform 1s;
+  transform-style: preserve-3d;
+}
+/* Style the front and back sides of the card */
+.front, .back{
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  position: absolute;
+  backface-visibility: hidden;
+}
+
+.front{
+  background: url(YAS.jpg);
+  background-size: cover;
+  background-position: center;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: white;
+}
+/* Style the name */
+.front h2{
+  font-size: 25px;
+  font-weight: 600;
+}
+.front button{
+  width: 120px;
+  border: 2px solid #fff;
+  background: transparent;
+  border-radius: 50px;
+  padding: 7px 20px;
+  cursor: pointer;
+  margin-top: 10px;
+  color: white;
+  font-weight: 600;
+}
+.front {
+  display: flex;
+}
+.back{
+  background: #fff;
+  color: #333;
+  padding: 20px 40px;
+  transform: rotateY(180deg);
+}
+.back h1{
+  font-size: 40px;
+  line-height: 40px;
+  margin-top: 15px;
+  margin-bottom: 20px;
+}
+
+.back h1 span{
+  font-weight: 400;
+}
+.back p{
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+.back p span{
+  font-weight: 600;
+}
+img[src="signature.png"] {
+  float: right;
+}
+
+
+.back img{
+  width: 70px;
+}
+.info p{
+  font-size: 14px;
+}
+.info p img{
+  width:15px;
+}
+.info p span{
+  color:  #097cdb;
+}
+.row{
+  display: flex;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.back button{
+  background: #0a0a0a;
+  color: #fff;
+  border: 0;
+  outline: 0;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-size: 14px;
+  margin-right: 15px;
+  box-shadow: 0 8px 10px rgba(3, 0, 173, 0.3);
+}
+/* Style the social media links */
+.back a{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 5px;
+}
+.back a img{
+  width: 50%;
+}
+.card:hover .card-inner{
+  transform: rotateY(180deg);
+}
